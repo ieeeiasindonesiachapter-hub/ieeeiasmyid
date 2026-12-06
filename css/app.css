@@ -162,3 +162,14 @@ footer#colophon #social-links a i { color: #fff !important; }
 
 /* Home banner picture chosen in the manager */
 .slide { background-size: cover; background-position: center; background-repeat: no-repeat; }
+
+/* Bilingual articles: English shows by default; html.lang-id (set in the page head, switched by site.js) shows Indonesian. */
+[data-lang="id"] { display: none !important; }
+html.lang-id [data-lang="en"] { display: none !important; }
+html.lang-id span[data-lang="id"] { display: inline !important; }
+html.lang-id div[data-lang="id"] { display: block !important; }
+.lang-switch { display: inline-flex; margin: 24px 0 14px; border: 1px solid #069; border-radius: 4px; overflow: hidden; }
+.lang-switch button { border: 0; background: #fff; color: #069; font-size: 13px; line-height: 18px; padding: 6px 14px; cursor: pointer; }
+.lang-switch button + button { border-left: 1px solid #069; }
+.lang-switch button[aria-pressed="true"] { background: #069; color: #fff; }
+.lang-switch button:focus-visible { outline: 2px solid #069 !important; outline-offset: -4px; }

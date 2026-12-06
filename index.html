@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>IEEE IAS Indonesia Chapter</title>
     <link rel="icon" href="/images/favicon.png">
+    <script>
+    /* Reader's language (English by default). Set before the page paints so the other language never flashes. */
+    (function () {
+        try {
+            var q = new URLSearchParams(location.search).get("lang");
+            if (q === "en" || q === "id") localStorage.setItem("lang", q);
+            if ((q || localStorage.getItem("lang")) === "id") document.documentElement.classList.add("lang-id");
+        } catch (e) {}
+    })();
+    </script>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700|Open+Sans:400,700">
     <link rel="stylesheet" href="/css/libs/bootstrap.min.css">
     <link rel="stylesheet" href="/css/libs/font-awesome.min.css">
@@ -93,9 +103,9 @@
                             <div class="row">
                                 <div class="col-lg-6 col-md-6 col-sm-12 content overlay">
                                     <div class="inner-content">
-                                        <h1>IEEE Industry Applications Society Indonesia Chapter is officially formed</h1>
-                                        <h2>IEEE has approved the formation of the IEEE Industry Applications Society Indonesia Chapter, effective 10 September 2025, to connect engineers and researchers working on industrial technology.</h2>
-                                        <a class="btn btn-primary" href="/articles/ieee-industry-applications-society-indonesia-chapter-is-officially-formed">Read more</a>
+                                        <h1><span data-lang="en">IEEE Industry Applications Society Indonesia Chapter is officially formed</span><span data-lang="id" lang="id">IEEE Industry Applications Society Indonesia Chapter resmi dibentuk</span></h1>
+                                        <h2><span data-lang="en">IEEE has approved the formation of the IEEE Industry Applications Society Indonesia Chapter, effective 10 September 2025, to connect engineers and researchers working on industrial technology.</span><span data-lang="id" lang="id">IEEE menyetujui pembentukan IEEE Industry Applications Society Indonesia Chapter, berlaku sejak 10 September 2025, untuk menghubungkan para insinyur dan peneliti di bidang teknologi industri.</span></h2>
+                                        <a class="btn btn-primary" href="/articles/ieee-industry-applications-society-indonesia-chapter-is-officially-formed"><span data-lang="en">Read more</span><span data-lang="id" lang="id">Baca selengkapnya</span></a>
                                     </div>
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-sm-12"></div>
@@ -109,35 +119,35 @@
         <div class="posts">
             <h3 class="boxed tiled"><span>Latest Articles</span></h3>
             <ul class="tiled row tiled-3">
-<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="activities" data-title="ias indonesia chapter webinar explores how electronics, mechatronics and informatics serve society">
+<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="activities" data-title="ias indonesia chapter webinar explores how electronics, mechatronics and informatics serve society webinar ias indonesia chapter mengulas peran elektronika, mekatronika, dan informatika bagi masyarakat">
     <div class="featured-image "  style="background-image: url('/storage/articles/body/w5Q8rT2mKx7LpVd3NcYh41ZbFsJ6uEaGo9WiHnXy.jpg');" >
         <div class="title">
             <ul class="tags"><li><a href="/articles?category=activities">Activities</a></li></ul>
-            <h4><a href="/articles/ias-indonesia-chapter-webinar-explores-how-electronics-mechatronics-and-informatics-serve-society">IAS Indonesia Chapter webinar explores how electronics, mechatronics and informatics serve society</a></h4>
+            <h4><a href="/articles/ias-indonesia-chapter-webinar-explores-how-electronics-mechatronics-and-informatics-serve-society"><span data-lang="en">IAS Indonesia Chapter webinar explores how electronics, mechatronics and informatics serve society</span><span data-lang="id" lang="id">Webinar IAS Indonesia Chapter mengulas peran elektronika, mekatronika, dan informatika bagi masyarakat</span></a></h4>
         </div>
     </div>
 </li>
-<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="events" data-title="webinar ias: manfaat teknologi elektronika, mekatronika, dan informatika bagi kehidupan masyarakat">
+<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="events" data-title="ias webinar: benefits of electronics, mechatronics and informatics technology for society webinar ias: manfaat teknologi elektronika, mekatronika, dan informatika bagi kehidupan masyarakat">
     <div class="featured-image "  style="background-image: url('/storage/articles/3cc81bf6c3d24a2d.jpg');" >
         <div class="title">
             <ul class="tags"><li><a href="/articles?category=events">Events</a></li></ul>
-            <h4><a href="/articles/webinar-ias-manfaat-teknologi-elektronika-mekatronika-dan-informatika-bagi-kehidupan-masyarakat">Webinar IAS: Manfaat Teknologi Elektronika, Mekatronika, dan Informatika bagi Kehidupan Masyarakat</a></h4>
+            <h4><a href="/articles/webinar-ias-manfaat-teknologi-elektronika-mekatronika-dan-informatika-bagi-kehidupan-masyarakat"><span data-lang="en">IAS Webinar: Benefits of Electronics, Mechatronics and Informatics Technology for Society</span><span data-lang="id" lang="id">Webinar IAS: Manfaat Teknologi Elektronika, Mekatronika, dan Informatika bagi Kehidupan Masyarakat</span></a></h4>
         </div>
     </div>
 </li>
-<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="activities" data-title="webinar on iot and ai innovation in healthcare and aquaculture draws 70 participants">
+<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="activities" data-title="webinar on iot and ai innovation in healthcare and aquaculture draws 70 participants webinar inovasi iot dan ai di bidang kesehatan dan budidaya perikanan dihadiri 70 peserta">
     <div class="featured-image "  style="background-image: url('/storage/articles/body/oU8Y1L9K1sLsmGsKfRhuaqbbG3AzPofhyRV7le2p.jpg');" >
         <div class="title">
             <ul class="tags"><li><a href="/articles?category=activities">Activities</a></li></ul>
-            <h4><a href="/articles/webinar-on-iot-and-ai-innovation-in-healthcare-and-aquaculture-draws-70-participants">Webinar on IoT and AI innovation in healthcare and aquaculture draws 70 participants</a></h4>
+            <h4><a href="/articles/webinar-on-iot-and-ai-innovation-in-healthcare-and-aquaculture-draws-70-participants"><span data-lang="en">Webinar on IoT and AI innovation in healthcare and aquaculture draws 70 participants</span><span data-lang="id" lang="id">Webinar inovasi IoT dan AI di bidang kesehatan dan budidaya perikanan dihadiri 70 peserta</span></a></h4>
         </div>
     </div>
 </li>
-<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="activities" data-title="webinar on iot and ai for community welfare presents fleet management, rural energy and iot training">
+<li class="col-lg-4 col-md-4 col-sm-6 col-xs-12" data-category="activities" data-title="webinar on iot and ai for community welfare presents fleet management, rural energy and iot training webinar iot dan ai untuk kesejahteraan masyarakat menampilkan manajemen armada, energi perdesaan, dan pelatihan iot">
     <div class="featured-image "  style="background-image: url('/storage/articles/body/t5Ai8j1ZfBZRXzlHwMdnBaN03EfQEJKWQwNqPQLS.jpg');" >
         <div class="title">
             <ul class="tags"><li><a href="/articles?category=activities">Activities</a></li></ul>
-            <h4><a href="/articles/webinar-on-iot-and-ai-for-community-welfare-presents-fleet-management-rural-energy-and-iot-training">Webinar on IoT and AI for community welfare presents fleet management, rural energy and IoT training</a></h4>
+            <h4><a href="/articles/webinar-on-iot-and-ai-for-community-welfare-presents-fleet-management-rural-energy-and-iot-training"><span data-lang="en">Webinar on IoT and AI for community welfare presents fleet management, rural energy and IoT training</span><span data-lang="id" lang="id">Webinar IoT dan AI untuk kesejahteraan masyarakat menampilkan manajemen armada, energi perdesaan, dan pelatihan IoT</span></a></h4>
         </div>
     </div>
 </li>

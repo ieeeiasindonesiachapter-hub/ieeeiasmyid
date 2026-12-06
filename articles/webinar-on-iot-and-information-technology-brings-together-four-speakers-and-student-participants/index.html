@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Webinar on IoT and information technology brings together four speakers and student participants – IEEE IAS Indonesia Chapter</title>
     <link rel="icon" href="/images/favicon.png">
+    <script>
+    /* Reader's language (English by default). Set before the page paints so the other language never flashes. */
+    (function () {
+        try {
+            var q = new URLSearchParams(location.search).get("lang");
+            if (q === "en" || q === "id") localStorage.setItem("lang", q);
+            if ((q || localStorage.getItem("lang")) === "id") document.documentElement.classList.add("lang-id");
+        } catch (e) {}
+    })();
+    </script>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700|Open+Sans:400,700">
     <link rel="stylesheet" href="/css/libs/bootstrap.min.css">
     <link rel="stylesheet" href="/css/libs/font-awesome.min.css">
@@ -88,16 +98,18 @@
 <div class="container">
         <div class="row">
             <div class="col-lg-12">
-                <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+                <article class="post" itemscope itemtype="https://schema.org/BlogPosting" data-title-en="Webinar on IoT and information technology brings together four speakers and student participants – IEEE IAS Indonesia Chapter" data-title-id="Webinar IoT dan teknologi informasi menghadirkan empat pembicara dan peserta dari kalangan mahasiswa – IEEE IAS Indonesia Chapter">
                     <div class="entry-content">
                         <header class="article-header">
-                            <h1 class="page-title" itemprop="headline">Webinar on IoT and information technology brings together four speakers and student participants</h1>
-                            <div class="author">By Administrator · <a href="/articles?category=activities">Activities</a></div>
-                            <div class="date">20 September, 2026</div>
+                            <div class="lang-switch" role="group" aria-label="Language / Bahasa"><button type="button" data-set-lang="en" aria-pressed="true">English</button><button type="button" data-set-lang="id" aria-pressed="false" lang="id">Bahasa Indonesia</button></div>
+                            <h1 class="page-title" itemprop="headline"><span data-lang="en">Webinar on IoT and information technology brings together four speakers and student participants</span><span data-lang="id" lang="id">Webinar IoT dan teknologi informasi menghadirkan empat pembicara dan peserta dari kalangan mahasiswa</span></h1>
+                            <div class="author"><span data-lang="en">By Administrator</span><span data-lang="id" lang="id">Oleh Administrator</span> · <a href="/articles?category=activities">Activities</a></div>
+                            <div class="date"><span data-lang="en">20 September, 2026</span><span data-lang="id" lang="id">20 September 2026</span></div>
                         </header>
                         <img class="img-responsive article-image" src="/storage/articles/nG9HdYK6CgyC2xSdtb9CD3LmGcfbxZjiJRNbCG1Q.jpg" alt="Webinar on IoT and information technology brings together four speakers and student participants">
                         <section class="post-content clearfix" style="margin-top: 20px;">
-                            <p>The IEEE Industry Applications Society (IAS) Indonesia Chapter held the online <strong>Webinar IoT dan Teknologi Informasi</strong> (IoT and Information Technology Webinar) on Saturday, <strong>13 December 2025</strong>, from 09:00 to 10:30 WIB via Zoom. Four lecturers from four Indonesian universities presented. Participants came from <strong>12 institutions</strong> across several cities, and included students, lecturers and school teachers.</p>
+                            <div data-lang="en">
+<p>The IEEE Industry Applications Society (IAS) Indonesia Chapter held the online <strong>Webinar IoT dan Teknologi Informasi</strong> (IoT and Information Technology Webinar) on Saturday, <strong>13 December 2025</strong>, from 09:00 to 10:30 WIB via Zoom. Four lecturers from four Indonesian universities presented. Participants came from <strong>12 institutions</strong> across several cities, and included students, lecturers and school teachers.</p>
 <h2>Highlights</h2>
 <p>The Chapter invited four speakers, each presenting a topic within their own field:</p>
 <ul>
@@ -115,8 +127,28 @@
 <p>The session ran on schedule and without disruption. A certificate of attendance was sent by email to participants after the webinar.</p>
 <h2>Next steps</h2>
 <p>The Chapter plans to continue organising activities on industry applications topics for students, lecturers and practitioners.</p>
+</div>
+<div data-lang="id" lang="id">
+<p>IEEE Industry Applications Society (IAS) Indonesia Chapter menyelenggarakan <strong>Webinar IoT dan Teknologi Informasi</strong> secara daring pada hari Sabtu, <strong>13 Desember 2025</strong>, pukul 09.00 sampai 10.30 WIB melalui Zoom. Empat dosen dari empat perguruan tinggi di Indonesia menjadi pembicara. Peserta berasal dari <strong>12 institusi</strong> di beberapa kota, terdiri atas mahasiswa, dosen, dan guru sekolah.</p>
+<h2>Sorotan</h2>
+<p>Chapter mengundang empat pembicara yang masing-masing membawakan topik dari bidang keahliannya:</p>
+<ul>
+<li><strong>Prof. Dr. Ir. Fahmi, S.T., M.Sc., IPM</strong> (Universitas Sumatera Utara): <em>Smart Garbage Electric Vehicle, Solusi transport sampah cerdas berbasis EV</em></li>
+<li><strong>Muhammad Yazid, B.Eng., M.Eng.</strong> (Institut Teknologi Sepuluh Nopember): <em>Algoritma Data Security untuk Perangkat IoT</em></li>
+<li><strong>Erwin Sutanto, S.T., M.Sc.</strong> (Universitas Airlangga): <em>Residual Current Monitor Application with Fiber Optic</em></li>
+<li><strong>Dr. Purba Daru Kusuma</strong> (Telkom University): <em>Collaborative Online Learning System</em></li>
+</ul>
+<p>Sesi tentang keamanan data untuk perangkat IoT didasarkan pada makalah &quot;Simple authentication method for vehicle monitoring IoT device with verifiable data integrity&quot; yang terbit di <em>IEEE Internet of Things Journal</em> pada 2022. Sesi ini membahas pemantauan kendaraan, ketika perangkat mengirimkan data sambil bergerak dan kualitas jaringan terus berubah. Paparan menetapkan tiga kebutuhan keamanan: autentikasi dua arah antara perangkat dan server, integritas data yang tersimpan di basis data server, dan anonimitas perangkat selama pengiriman.</p>
+<p>Paparan kemudian menjelaskan mengapa beberapa pendekatan yang umum kurang cocok untuk perangkat keras berdaya rendah. Enkripsi kunci publik membutuhkan komputasi yang mahal, dan kunci bersama yang statis memungkinkan perangkat dikloning begitu kuncinya berhasil diambil. Kumpulan shadow identifier memakan memori perangkat yang terbatas, dan gateway tepercaya menjadi titik kegagalan tunggal. Sebagai alternatif, pembicara memaparkan protokol berbasis enkripsi simetris dan rantai hash paralel. Paparan mencakup fase inisialisasi, jabat tangan antara perangkat dan server, serta penanganan kegagalan pengiriman, dan ditutup dengan analisis keamanan dan kinerja dari sisi biaya komunikasi dan komputasi.</p>
+<h2>Partisipasi</h2>
+<p>Webinar ini menarik peserta yang beragam. Peserta berasal dari 12 institusi, sebagian besar perguruan tinggi ditambah satu sekolah menengah kejuruan. Telkom University, Institut Teknologi Sepuluh Nopember (ITS), dan Universitas Negeri Malang menjadi kelompok terbesar. Institusi lain yang hadir adalah Universitas Muhammadiyah Ponorogo, Universitas Jember, Universitas Logistik dan Bisnis Internasional, Universitas NU Sidoarjo, Binus University, Universitas Brawijaya, Universitas Airlangga, UMKT, dan SMK Negeri 2 Pontianak.</p>
+<p>Secara geografis, peserta bergabung dari beberapa kota di Jawa, antara lain Surabaya, Malang, Ponorogo, Jember, Sidoarjo, dan Bandung, serta dari Pontianak di Kalimantan Barat. Peserta meliputi mahasiswa jenjang sarjana dan pascasarjana, dosen dan tenaga akademik, serta seorang guru sekolah kejuruan. Institusi negeri maupun swasta turut serta, dan bidang peserta beragam, mulai dari teknik, sains, dan komputer hingga bidang lain seperti gizi.</p>
+<p>Sesi berjalan tepat waktu dan tanpa gangguan. Sertifikat kehadiran dikirim melalui email kepada peserta setelah webinar.</p>
+<h2>Langkah selanjutnya</h2>
+<p>Chapter berencana terus menyelenggarakan kegiatan bertopik aplikasi industri bagi mahasiswa, dosen, dan praktisi.</p>
+</div>
                         </section>
-                        <p><a href="/articles">&larr; All articles</a></p>
+                        <p><a href="/articles"><span data-lang="en">&larr; All articles</span><span data-lang="id" lang="id">&larr; Semua artikel</span></a></p>
                     </div>
                 </article>
             </div>

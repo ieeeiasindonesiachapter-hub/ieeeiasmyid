@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Not Found – IEEE IAS Indonesia Chapter</title>
     <link rel="icon" href="/images/favicon.png">
+    <script>
+    /* Reader's language (English by default). Set before the page paints so the other language never flashes. */
+    (function () {
+        try {
+            var q = new URLSearchParams(location.search).get("lang");
+            if (q === "en" || q === "id") localStorage.setItem("lang", q);
+            if ((q || localStorage.getItem("lang")) === "id") document.documentElement.classList.add("lang-id");
+        } catch (e) {}
+    })();
+    </script>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700|Open+Sans:400,700">
     <link rel="stylesheet" href="/css/libs/bootstrap.min.css">
     <link rel="stylesheet" href="/css/libs/font-awesome.min.css">

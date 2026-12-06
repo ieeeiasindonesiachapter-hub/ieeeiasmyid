@@ -60,6 +60,30 @@
         body.focus();
     });
 
+    // Language switch on bilingual articles. The choice is remembered for the whole site (article titles in
+    // lists follow it) and kept in the address as ?lang=id so a shared link opens in the same language.
+    var article = $('article[data-title-id]');
+    function applyLang(lang) {
+        var root = document.documentElement;
+        root.classList.toggle('lang-id', lang === 'id');
+        root.setAttribute('lang', lang);
+        document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang));
+        });
+        if (article) { document.title = article.getAttribute('data-title-' + lang); }
+    }
+    applyLang(document.documentElement.classList.contains('lang-id') ? 'id' : 'en');
+    document.addEventListener('click', function (e) {
+        var btn = e.target.closest && e.target.closest('[data-set-lang]');
+        if (!btn) { return; }
+        var lang = btn.getAttribute('data-set-lang');
+        try { localStorage.setItem('lang', lang); } catch (err) {}
+        applyLang(lang);
+        var url = new URL(location.href);
+        if (lang === 'id') { url.searchParams.set('lang', 'id'); } else { url.searchParams.delete('lang'); }
+        history.replaceState(null, '', url);
+    });
+
     document.addEventListener('submit', function (e) {
         var message = e.target.getAttribute && e.target.getAttribute('data-confirm');
         if (message && !window.confirm(message)) {
